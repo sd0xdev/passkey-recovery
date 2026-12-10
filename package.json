@@ -76,12 +76,12 @@
     "typescript": "7.0.2",
     "vite": "8.3.5",
     "vitest": "5.0.5",
-    "wrangler": "4.156.0"
+    "wrangler": "4.172.1"
   },
   "dependencies": {
     "@noble/curves": "2.4.0",
     "@noble/hashes": "2.4.0",
-    "viem": "2.57.13"
+    "viem": "2.58.10"
   },
   "optionalDependencies": {
     "@foundry-rs/anvil-darwin-amd64": "1.7.1",
